@@ -178,9 +178,6 @@ func _show_title_menu() -> void:
 			_start_local_multiplayer()
 		return
 	# Headless test runs drive the menu themselves.
-	if not TutorialProgress.is_done() and DisplayServer.get_name() != "headless":
-		_start_tutorial(true)
-		return
 	input_locked = true
 	player_controller.enabled = false
 	grid_manager.get_parent().visible = false
